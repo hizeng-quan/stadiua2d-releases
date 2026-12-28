@@ -107,7 +107,7 @@ Game có **2 chế độ điều khiển**, đổi nhanh bằng phím **`V`** ho
 
 ## Báo lỗi và góp ý
 
-Nếu gặp lỗi khi tải, cập nhật hoặc chơi game, mở một **[Issue mới](https://github.com/hizeng-quan/stadiua2d-releases/issues/new)** kèm:
+Nếu bạn muốn đề xuất ý tưởng hay gặp lỗi khi tải, cập nhật hoặc chơi game, bạn có thể vào đường link **[Google Form](https://docs.google.com/forms/d/e/1FAIpQLSest98BH62ofPiZZbZ3Vw9-Pz9edR-ENDRnPUJqLSl0FU-gsg/viewform?usp=dialog)** này hoặc mở một **[Issue mới](https://github.com/hizeng-quan/stadiua2d-releases/issues/new)** kèm:
 1. **Phiên bản game** (xem ở góc màn hình Menu chính hoặc trong *Cài Đặt*).
 2. **Chế độ đang gặp lỗi** (Cốt Truyện, Đấu Nhanh, Luyện Tập, Chiêu Mộ, v.v.).
 3. **Cách tái hiện ngắn gọn** và ảnh chụp màn hình hoặc video (nếu có).
