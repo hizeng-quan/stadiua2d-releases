@@ -8,6 +8,12 @@
 [![Platform](https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-Windows%20x64-2563eb)](#hướng-dẫn-tải-và-cài-đặt)
 [![Engine](https://img.shields.io/badge/Engine-Unity%206-111827)](#cấu-hình-yêu-cầu)
 
+<br />
+
+<img width="1920" height="1080" alt="STADIUA 2D: Pitch Masters Banner" src="https://github.com/user-attachments/assets/6b8321e6-1fe7-4e37-845d-e448ff93161e" />
+
+<br />
+
 [Tải bản mới nhất](https://github.com/hizeng-quan/stadiua2d-releases/releases/latest) · [Hướng dẫn cài đặt](#hướng-dẫn-tải-và-cài-đặt) · [Điều khiển](#điều-khiển-cơ-bản) · [Báo lỗi](https://github.com/hizeng-quan/stadiua2d-releases/issues)
 
 </div>
@@ -21,6 +27,10 @@
 ---
 
 ## Tính năng chính
+
+<p align="center">
+<img width="1920" height="1080" alt="STADIUA 2D: Lối chơi cốt lõi & Tính năng" src="https://github.com/user-attachments/assets/6e4ddb89-3f4a-4ecc-afde-7176a1050893" />
+</p>
 
 - **Lối chơi 5v5 2.5D:** bóng bay theo quỹ đạo 3 chiều có xoáy cứa lòng; hỗ trợ không chiến (đánh đầu, vô-lê, nửa nảy), các tình huống cố định (đá phạt có hàng rào, phạt góc, phạt đền, đá biên, phát bóng lên) và phát lại highlight nhiều góc quay.
 - **Chiến thuật và AI 3 tuyến:** xếp đội hình trên lưới chiến thuật, chỉnh Pressing, Cự ly, Nhịp độ; đổi chiến thuật và thay người ngay trong trận.
